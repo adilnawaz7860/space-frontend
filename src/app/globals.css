@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+body { font-family: var(--font-dm-sans), system-ui, sans-serif; }
+h1,h2,h3,h4 { font-family: var(--font-syne), system-ui, sans-serif; }
+
+* { scrollbar-width: thin; scrollbar-color: #3f3f46 transparent; }
+*::-webkit-scrollbar { width: 4px; }
+*::-webkit-scrollbar-track { background: transparent; }
+*::-webkit-scrollbar-thumb { background: #3f3f46; border-radius: 2px; }
+
+/* Force pointer cursor on all interactive elements — override Tailwind preflight */
+button,
+button *,
+[role="button"],
+a[href],
+select {
+  cursor: pointer !important;
+}
+
+button:disabled,
+button:disabled * {
+  cursor: not-allowed !important;
+  opacity: 0.5;
+}
